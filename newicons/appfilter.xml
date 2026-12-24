@@ -12896,6 +12896,9 @@
 	<item component="ComponentInfo{com.computerlunch.evolution/com.google.firebase.MessagingUnityPlayerActivity}" drawable="cells"/>
 	<item component="ComponentInfo{com.computerlunch.evolutionbeta/com.google.firebase.MessagingUnityPlayerActivity}" drawable="cells"/>
 
+	<!-- CeLOE LMS Tel-U -->
+	<item component="ComponentInfo{id.ac.telkomuniversity.celoestudent/id.ac.telkomuniversity.celoestudent.MainActivity}" drawable="celoe_student"/>
+
 	<!-- CELSE -->
 	<item component="ComponentInfo{com.adalet/com.adalet.activities.SplashActivity}" drawable="celse"/>
 
@@ -47870,6 +47873,9 @@
 	<!-- My Tamagotchi Forever -->
 	<item component="ComponentInfo{eu.bandainamcoent.mytamagotchiforever/com.prime31.UnityPlayerNativeActivity}" drawable="my_tamagotchi_forever"/>
 
+	<!-- My Tel-U -->
+	<item component="ComponentInfo{com.telu.puti.mytelu/com.telu.puti.mytelu.MainActivity}" drawable="mytelu"/>
+
 	<!-- My Tele2 -->
 	<item component="ComponentInfo{ru.tele2.mytele2/ru.tele2.mytele2.presentation.splash.SplashActivity}" drawable="my_tele2"/>
 	<item component="ComponentInfo{ru.tele2.mytele2/ru.tele2.mytele2.ui.splash.splashnew.SplashActivity}" drawable="my_tele2"/>
@@ -64674,6 +64680,9 @@
 	<!-- Skool -->
 	<item component="ComponentInfo{com.skool.skoolcommunities/com.skool.skoolcommunities.ui.activities.MainActivity}" drawable="skool"/>
 
+	<!-- SKPORT -->
+	<item component="ComponentInfo{com.gryphline.skport/com.gryphline.skport.app.splash.SplashActivity}" drawable="skport"/>
+
 	<!-- Skred -->
 	<item component="ComponentInfo{mobi.skred.app/org.twinlife.twinme.ui.SplashScreenActivity}" drawable="skred"/>
 
@@ -68190,6 +68199,9 @@
 	<item component="ComponentInfo{com.Neurononfire.SupremeDuelist/com.unity3d.player.UnityPlayerActivity}" drawable="supreme_duelist_stickman"/>
 	<item component="ComponentInfo{com.NeronsBrother.SupremeDuelist2022/com.unity3d.player.UnityPlayerActivity}" drawable="supreme_duelist_stickman"/>
 
+	<!-- Sure Finances -->
+	<item component="ComponentInfo{am.sure.mobile/am.sure.mobile.MainActivity}" drawable="sure_finances"/>
+
 	<!-- Surfshark -->
 	<item component="ComponentInfo{com.surfshark.vpnclient.android/com.surfshark.vpnclient.android.StartActivity}" drawable="surfshark"/>
 
@@ -68646,6 +68658,9 @@
 
 	<!-- T3 Arena -->
 	<item component="ComponentInfo{com.xd.t3.global/com.xindong.t3game.GamePlayerActivity}" drawable="t3_arena"/>
+
+	<!-- T3 Code -->
+	<item component="ComponentInfo{com.t3tools.t3code/com.t3tools.t3code.MainActivity}" drawable="t3_code"/>
 
 	<!-- Tab -->
 	<item component="ComponentInfo{com.bring10.tab/com.bring10.tab.CameraActivity}" drawable="tab"/>
@@ -69842,6 +69857,9 @@
 
 	<!-- Telpark -->
 	<item component="ComponentInfo{com.delaware.empark/com.delaware.empark.presentation.splash.SplashActivity}" drawable="letter_uppercase_square_k"/>
+
+	<!-- TelU Openlib -->
+	<item component="ComponentInfo{com.telu.openlib/com.telu.openlib.MainActivity}" drawable="telu_openlib"/>
 
 	<!-- Temp Mail -->
 	<item component="ComponentInfo{io.tempmail.android/io.tempmail.mvp.root.RootActivity}" drawable="letter_lowercase_square_t"/>
@@ -80900,6 +80918,9 @@
 	<item component="ComponentInfo{com.punicapp.whoosh/com.punicapp.whoosh.activities.ClientSplashActivity}" drawable="whoosh"/>
 	<item component="ComponentInfo{com.punicapp.whoosh/com.punicapp.whoosh.activities.SplashActivity}" drawable="whoosh"/>
 	<item component="ComponentInfo{com.punicapp.whoosh/bike.whoosh.client.splash.ui.ClientSplashActivity}" drawable="whoosh"/>
+
+	<!-- Whoosh - Kereta Cepat -->
+	<item component="ComponentInfo{com.cars.jbrticket/io.dcloud.PandoraEntry}" drawable="whoosh_kereta_cepat"/>
 
 	<!-- Whoscall -->
 	<item component="ComponentInfo{gogolook.callgogolook2/gogolook.callgogolook2.main.LauncherActivity}" drawable="whoscall"/>
